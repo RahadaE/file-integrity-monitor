@@ -65,6 +65,11 @@ FILE DELETED: file2.txt
 - Database integration
 - Malware detection basics
 
+
+## Demo
+
+![Demo](screenshot/demo.png)
+
 ## Author
 
 Rahada E
